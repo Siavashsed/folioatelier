@@ -617,5 +617,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Savings Rate Matters Less Than Your Defaults",
+    "slug": "finance-tips-defaults-beat-willpower",
+    "meta_description": "Most finance tips fail because they rely on willpower. Here's what actually works: automation, a cash buffer, and paying debt by rate.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/10972831/pexels-photo-10972831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.uchicago.edu",
+      "federalreserve.gov",
+      "fdic.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Berlin's 130 Million Euro Culture Cut Hit Collectives First and Hardest",
+    "slug": "berlin-culture-cuts-2023-arts-collectives",
+    "meta_description": "Berlin's late 2023 culture cuts hit arts collectives hardest. Here's the reaction, the numbers, and what the field should do before 2024 lands.",
+    "date": "November 24, 2023",
+    "date_iso": "2023-11-24",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/7896717/pexels-photo-7896717.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "news.artnet.com",
+      "documenta.de"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
