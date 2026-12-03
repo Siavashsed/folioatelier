@@ -653,5 +653,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Automate Your Savings Before You Trust Your Willpower",
+    "slug": "automate-savings-before-willpower",
+    "meta_description": "Good finance tips start with removing willpower from the plan. Automate savings, build a boring buffer, and handle irregular income without panic.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/16695380/pexels-photo-16695380.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
