@@ -670,5 +670,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Savings Rate Beats Your Investment Picks, and I Have Receipts",
+    "slug": "savings-rate-beats-investment-picks",
+    "meta_description": "General finance tips from a decade of fixing my own money mistakes: automate first, kill small leaks, and stop chasing returns you can't control.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/7983134/pexels-photo-7983134.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
