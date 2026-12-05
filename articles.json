@@ -688,5 +688,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Irregular Income Is Why Your Finance Tips Keep Failing",
+    "slug": "irregular-income-finance-tips",
+    "meta_description": "Most general finance tips assume a steady paycheck. Here's what actually works when your income arrives in lumps, from an artist-friendly angle.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/3868899/pexels-photo-3868899.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
