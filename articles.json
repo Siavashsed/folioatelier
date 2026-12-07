@@ -724,5 +724,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Automate Your Savings Before You Touch Any Other Money Rule",
+    "slug": "automate-savings-first-finance-tips",
+    "meta_description": "General finance tips from a decade of messy budgets: automate savings first, build a small buffer, and stop trusting willpower.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/7695196/pexels-photo-7695196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
