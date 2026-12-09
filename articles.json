@@ -741,5 +741,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Budget Isn't the Problem, Your Irregular Income Is",
+    "slug": "irregular-income-finance-tips-2",
+    "meta_description": "Solid finance tips for people with uneven income: pay yourself a wage, build a buffer, and stop chasing fund-picking. Real numbers, real mistakes.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/7014946/pexels-photo-7014946.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
