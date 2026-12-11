@@ -810,5 +810,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Good Finance Tips Start With a Boring Cash Buffer, Not Returns",
+    "slug": "finance-tips-cash-buffer-first",
+    "meta_description": "The best general finance tips are dull: a cash buffer, automation and one honest spending audit. Here's what worked for me and what didn't.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/64824/pexels-photo-64824.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
