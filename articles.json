@@ -827,5 +827,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most General Finance Tips Fail People Who Get Paid Irregularly",
+    "slug": "general-finance-tips-irregular-income",
+    "meta_description": "General finance tips usually assume a steady paycheck. Here's what works when your income lurches, from a working collective's books.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/3873931/pexels-photo-3873931.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
