@@ -861,5 +861,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Automate Your Savings First, Because Willpower Loses Every Time",
+    "slug": "automate-savings-general-finance-tips",
+    "meta_description": "General finance tips from experience: automate savings, build a buffer sized to your income, and audit what quietly drains you each month.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/11412585/pexels-photo-11412585.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
