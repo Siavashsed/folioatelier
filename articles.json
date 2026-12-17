@@ -878,5 +878,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "General Finance Tips Fail Without One Boring Automatic Habit",
+    "slug": "general-finance-tips-automatic-habit",
+    "meta_description": "Most general finance tips fail because they demand monthly willpower. Here's what works instead: automation, a small buffer, and fewer things to track.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/31330742/pexels-photo-31330742.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Glaze and the Lawsuits That Made Artists Organize in 2023",
+    "slug": "glaze-artist-lawsuits-collectives-2023",
+    "meta_description": "In 2023 artists sued AI image makers and shipped Glaze. A first-hand look at what the collectives got right, what failed, and what it meant for the field.",
+    "date": "July 25, 2023",
+    "date_iso": "2023-07-25",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/5682152/pexels-photo-5682152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "arxiv.org",
+      "glaze.cs.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
