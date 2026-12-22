@@ -931,5 +931,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That $4,000 in Your Art Account Isn't All Yours",
+    "slug": "finance-tips-artists-split-money-first",
+    "meta_description": "General finance tips for artists and collectives: split tax and shared money first, automate it, and budget only what's truly yours.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/5393582/pexels-photo-5393582.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "nber.org",
+      "federalreserve.gov",
+      "consumerfinance.gov"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
