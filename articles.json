@@ -950,5 +950,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Artists, Stop Budgeting by the Month. Split Every Check.",
+    "slug": "artists-split-every-check",
+    "meta_description": "General finance tips for artists with uneven pay: split every check the day it lands, hold tax money apart and build a small cash buffer.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/4348194/pexels-photo-4348194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Array's 11 Members Won the Turner. Now Pay Them Properly",
+    "slug": "array-collective-turner-prize-2021-win",
+    "meta_description": "Array Collective won the Turner Prize 2021 in Coventry. What the Belfast win means for arts collectives, and the money problem it leaves open.",
+    "date": "October 09, 2021",
+    "date_iso": "2021-10-09",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/2956376/pexels-photo-2956376.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tate.org.uk",
+      "legislation.gov.uk",
+      "theguardian.com",
+      "a-n.co.uk"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
