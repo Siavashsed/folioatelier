@@ -1005,5 +1005,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Artists, Skip the Budget and Open a Tax Account First",
+    "slug": "artists-open-tax-account-first",
+    "meta_description": "General finance tips for artists and collectives: split every payment, save for taxes first, and build a buffer that survives slow months.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/40312887/pexels-photo-40312887.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
