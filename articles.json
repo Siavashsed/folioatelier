@@ -1022,5 +1022,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Next Art Payment Isn't All Yours. Split It First.",
+    "slug": "split-every-art-payment-first",
+    "meta_description": "General finance tips for artists paid in lumps: split every payment the day it lands, hold tax money apart, and build a $500 cushion.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/30548799/pexels-photo-30548799.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "consumerfinance.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
