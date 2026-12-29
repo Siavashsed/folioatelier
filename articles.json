@@ -1040,5 +1040,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Artists, Split Every $1,200 Check Before You Budget a Dime",
+    "slug": "split-art-income-before-you-budget",
+    "meta_description": "General finance tips for artists with uneven pay: split each check on arrival, set tax money aside first, and build a cushion before budgeting.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/7859262/pexels-photo-7859262.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "journals.uchicago.edu",
+      "fdic.gov"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
