@@ -1059,5 +1059,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Budgeting and Split Every Art Sale the Day It Lands",
+    "slug": "split-every-art-sale-first",
+    "meta_description": "General finance tips for artists with uneven pay: split each sale into tax, materials, buffer and wages the day it arrives.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/39205334/pexels-photo-39205334.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "nber.org"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
