@@ -1077,5 +1077,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most General Finance Tips Forget the Artist's January Tax Bill",
+    "slug": "general-finance-tips-artists-tax-first",
+    "meta_description": "General finance tips for artists and collectives: split every payment the day it lands, set tax aside first, and stop budgeting from your balance.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/1092050/pexels-photo-1092050.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "consumerfinance.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Four Artists Just Took One Turner Prize, and They Asked To",
+    "slug": "turner-prize-2019-four-way-win",
+    "meta_description": "The Turner Prize 2019 went to all four nominees after they asked to share it. What happened in Margate and why collectives should pay attention.",
+    "date": "July 23, 2019",
+    "date_iso": "2019-07-23",
+    "author": "Adrian Bellamy",
+    "image": "",
+    "outbound_links": [
+      "turnercontemporary.org",
+      "tate.org.uk",
+      "artscouncil.org.uk",
+      "documenta.de"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
