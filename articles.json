@@ -1115,5 +1115,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The First General Finance Tip Artists Need: Open Another Account",
+    "slug": "artists-open-a-tax-account-first",
+    "meta_description": "General finance tips for artists start with a separate tax account. Here's the split I use, what to skip, and where it breaks.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Adrian Bellamy",
+    "image": "https://images.pexels.com/photos/4622227/pexels-photo-4622227.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "nber.org"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
